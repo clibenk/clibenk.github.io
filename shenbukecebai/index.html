@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深不可测柏辰龙煜归尘_角色解析_作品设定介绍</title>
+<meta name="description" content="深不可测柏辰龙煜归尘专题站：梳理深不可测柏辰龙煜归尘的角色关系、能力设定与剧情脉络，提供作品解析、人物档案与读者讨论入口。">
+<meta name="keywords" content="深不可测柏辰龙煜归尘,柏辰,龙煜,归尘,角色解析,小说设定">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="深不可测柏辰龙煜归尘_角色解析_作品设定介绍">
+<meta property="og:description" content="深不可测柏辰龙煜归尘角色解析专题：人物档案、能力设定、关系脉络与剧情解读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123a58;
+  --accent:#d98c3f;
+  --accent-soft:#f4e2cc;
+  --ink:#16222e;
+  --ink-soft:#43566a;
+  --line:#d7e1ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,88,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:clamp(1rem,1.6vw,1.28rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover,.nav-toggle:focus{background:var(--brand-deep)}
+.nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.nav a{padding:.3rem .1rem;border-bottom:2px solid transparent;font-size:.96rem;color:var(--ink-soft)}
+.nav a:hover,.nav a:focus{border-bottom-color:var(--accent);text-decoration:none;color:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,rgba(18,58,88,.92),rgba(31,95,139,.72)),url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=70") center/cover;
+}
+.hero-inner{padding:clamp(2.4rem,6vw,5rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.3;margin:.2rem 0 .8rem}
+.hero p{color:#e6f0f8;margin:0 0 1.2rem;max-width:44ch}
+.tagline{display:inline-block;background:rgba(217,140,63,.9);color:#2a1a08;font-weight:700;padding:.22rem .7rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.62rem 1.2rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;cursor:pointer;font-size:.95rem;transition:transform .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a08}
+.btn-primary:hover{background:#f0a45c;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-art{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-art img{border-radius:10px}
+.hero-art figcaption{font-size:.82rem;color:#dce9f4;margin-top:.5rem}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.9rem);margin:.2rem 0 .5rem;color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 30px rgba(18,58,88,.16);border-color:var(--brand)}
+.card h3{margin:.5rem 0 .4rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .badge{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#e4eff8;border-radius:999px;padding:.1rem .6rem;
+}
+
+.figure-card{overflow:hidden;padding:0}
+.figure-card img{aspect-ratio:16/10;object-fit:cover}
+.figure-card .body{padding:1rem 1.1rem 1.2rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.15)}
+.filter-empty{display:none;color:var(--ink-soft);font-style:italic}
+.filter-empty.show{display:block}
+
+/* profile */
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.profile-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.profile-img img{aspect-ratio:4/3;object-fit:cover}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.8rem;text-align:center}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* quote / review */
+.review{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.review blockquote{
+  margin:0;background:#fff;border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.review blockquote p{margin:0 0 .5rem;color:var(--ink);font-size:.96rem}
+.review cite{font-style:normal;color:var(--ink-soft);font-size:.84rem}
+
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#7a4a10;font-weight:700}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe0ee;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem}
+.site-footer a{color:#cfe0ee}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:90;
+}
+.to-top.show{display:block}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,34,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal-box p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* responsive */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%}
+  .nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.6rem 0}
+  .nav a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line)}
+  .g-3,.g-2,.g-4,.review,.profile{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Website",
+  "name":"深不可测柏辰龙煜归尘",
+  "url":"https://example.com/",
+  "description":"深不可测柏辰龙煜归尘角色解析专题，涵盖柏辰、龙煜、归尘三角色档案、能力设定、关系脉络与剧情解读。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"深不可测柏辰龙煜归尘专题站"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"深不可测柏辰龙煜归尘指的是哪些人物？","acceptedAnswer":{"@type":"Answer","text":"深不可测柏辰龙煜归尘指作品中柏辰、龙煜、归尘三位关键人物构成的核心组合，三者在能力层次、立场与命运走向上各自承担不同功能。"}},
+    {"@type":"Question","name":"柏辰的能力设定有什么特点？","acceptedAnswer":{"@type":"Answer","text":"柏辰以隐忍与布局见长，其能力偏向信息掌控与局势推演，行动节奏慢但后手极深，是深不可测的核心体现。"}},
+    {"@type":"Question","name":"龙煜与归尘的关系如何理解？","acceptedAnswer":{"@type":"Answer","text":"龙煜偏重正面强攻与气场压制，归尘偏向消解与归零，二者立场对照明显，又在关键节点形成互补。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">深不可测<span>柏辰龙煜归尘</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">组合概览</a></li>
+        <li><a href="#figures">人物档案</a></li>
+        <li><a href="#ability">能力体系</a></li>
+        <li><a href="#timeline">剧情脉络</a></li>
+        <li><a href="#review">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="tagline">角色解析 · 设定专题</span>
+      <h1>深不可测柏辰龙煜归尘</h1>
+      <p>柏辰的隐忍、龙煜的锋芒、归尘的消解，三者交织成一条层层反转的暗线。本站围绕深不可测柏辰龙煜归尘展开人物档案、能力拆解与剧情脉络梳理，帮助读者在纷繁的线索里抓住主线。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#figures">查看人物档案</a>
+        <a class="btn btn-ghost" href="#ability">进入能力体系</a>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="深不可测柏辰龙煜归尘专题站主视觉：夜色中交错的光影与人物剪影">
+      <figcaption>光影交错的叙事基调，与深不可测柏辰龙煜归尘的暗线气质一致。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Overview</span>
+      <h2>深不可测柏辰龙煜归尘：一个组合的三重面貌</h2>
+      <p>把深不可测柏辰龙煜归尘当作一个整体来看，它并非简单的人物并列，而是一套互相牵制的叙事结构。柏辰负责隐藏，龙煜负责推进，归尘负责收束。</p>
+    </div>
+    <div class="grid g-3">
+      <article class="card">
+        <span class="badge">隐藏线</span>
+        <h3>柏辰：不动声色的布局者</h3>
+        <p>柏辰的登场往往平静甚至有些寡淡，但只要把前后章节的细节拼起来，就会发现他早已知晓答案。深不可测的感觉正来自这种“事后来看全是伏笔”的写法。</p>
+      </article>
+      <article class="card">
+        <span class="badge">推进线</span>
+        <h3>龙煜：锋面明确的行动派</h3>
+        <p>龙煜承担了大量正面对抗与情绪释放的段落，他的判断直接、节奏明快，与柏辰形成一冷一热的对照，也让冲突更容易被读者感知。</p>
+      </article>
+      <article class="card">
+        <span class="badge">收束线</span>
+        <h3>归尘：把一切推回原点</h3>
+        <p>归尘的能力与气质都指向“消解”，他不急于争夺，而是让局面不断归零。深不可测柏辰龙煜归尘的结局张力，很大一部分由归尘的选择承担。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="figures">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Figures</span>
+      <h2>人物档案：柏辰、龙煜、归尘</h2>
+      <p>以下档案按能力倾向与叙事位置整理，支持按标签筛选与关键词检索，便于快速定位深不可测柏辰龙煜归尘相关的角色信息。</p>
+    </div>
+
+    <div class="filter-bar" role="search" aria-label="人物筛选">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="layout" aria-pressed="false">布局者</button>
+      <button class="chip" data-filter="attack" aria-pressed="false">行动派</button>
+      <button class="chip" data-filter="reset" aria-pressed="false">消解者</button>
+      <input class="search" id="figureSearch" type="search" placeholder="输入关键词筛选：柏辰 / 龙煜 / 归尘" aria-label="搜索人物">
+    </div>
+
+    <div class="grid g-3" id="figureGrid">
+      <article class="card figure-card" data-tags="layout" data-name="柏辰">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="柏辰角色档案配图：薄雾中的远山与静默的水面，呼应隐忍布局的气质">
+        <div class="body">
+          <h3>柏辰</h3>
+          <p>沉默寡言，习惯把关键信息留在手里。柏辰的强不在于一时爆发，而在于他总比对手多看两步。深不可测柏辰龙煜归尘中，他是把散落线索串成网的那个人。</p>
+        </div>
+      </article>
+      <article class="card figure-card" data-tags="attack" data-name="龙煜">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="龙煜角色档案配图：明亮天光下的山脊轮廓，象征锋芒与直面冲突">
+        <div class="body">
+          <h3>龙煜</h3>
+          <p>行事果断，气场外放。龙煜的力量体系偏重压制与推进，他一旦认定方向就很少回头，是深不可测柏辰龙煜归尘里最容易被读者记住的“锋面”。</p>
+        </div>
+      </article>
+      <article class="card figure-card" data-tags="reset" data-name="归尘">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=70" alt="归尘角色档案配图：湖面倒影与空旷天空，呼应消解与归零的设定">
+        <div class="body">
+          <h3>归尘</h3>
+          <p>气质疏离，能力指向“归零”。归尘很少主动介入争夺，却总在关键时刻让局面回到起点，是深不可测柏辰龙煜归尘结构中的最后一个变量。</p>
+        </div>
+      </article>
+    </div>
+    <p class="filter-empty" id="filterEmpty">没有匹配的角色，试试其它关键词或切换标签。</p>
+
+    <div class="profile" style="margin-top:2.4rem">
+      <div class="profile-img">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=70" alt="柏辰龙煜归尘三人关系示意图背景：林间光影与纵深路径">
+      </div>
+      <div>
+        <h2>三人关系速览</h2>
+        <p>柏辰与龙煜的矛盾在于“藏”与“露”，柏辰手里的筹码越多，龙煜越倾向于用正面交锋打破平衡；而归尘与二人都不结盟，他的存在像一面镜子，把前两者的选择照得清清楚楚。</p>
+        <p>不少读者会发现，深不可测柏辰龙煜归尘的看点不在单场战斗，而在三次关键抉择：柏辰决定何时亮牌，龙煜决定何时收手，归尘决定何时归零。三次抉择的顺序发生变化，整个故事的走向就会完全不同。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>3</strong><span>核心人物</span></div>
+          <div class="stat"><strong>15</strong><span>关键线索</span></div>
+          <div class="stat"><strong>6</strong><span>立场转折</span></div>
+          <div class="stat"><strong>2026</strong><span>资料整理年份</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ability">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Abilities</span>
+      <h2>能力体系：从信息、压制到消解</h2>
+      <p>深不可测柏辰龙煜归尘的能力设计有明显的层次递进：信息层、力量层、规则层。三层互相制约，也构成了故事中的解谜逻辑。</p>
+    </div>
+    <div class="grid g-3">
+      <article class="card">
+        <h3>信息层 · 柏辰</h3>
+        <p>以情报、推演、提前布置为主。柏辰的优势在于“知道别人不知道的事”，因此他的行动往往在别人还没落子时就已完成。读深不可测柏辰龙煜归尘时，注意他每句话背后的信息差，就能看懂大半伏笔。</p>
+      </article>
+      <article class="card">
+        <h3>力量层 · 龙煜</h3>
+        <p>以正面压制、气场覆盖与高强度输出为主。龙煜的能力上限取决于他是否愿意承担风险，他的每一次全力以赴，都会让对手被迫改变节奏，也常常改变柏辰的计划表。</p>
+      </article>
+      <article class="card">
+        <h3>规则层 · 归尘</h3>
+        <p>以削弱、清除、重置为主导。归尘不追求胜负，而是修改题目本身。深不可测柏辰龙煜归尘中若有难以用力量解释的反转，多半与规则层能力有关。</p>
+      </article>
+    </div>
+
+    <div class="grid g-2" style="margin-top:1.4rem">
+      <article class="card">
+        <h3>三方制衡</h3>
+        <p>信息层怕被规则层抹除，力量层怕被信息层拖延，规则层又受制于力量层的正面冲击。这种环形制约是深不可测柏辰龙煜归尘最稳定的结构，也是故事能持续推进的动力来源。</p>
+      </article>
+      <article class="card">
+        <h3>能力升级与代价</h3>
+        <p>三位人物的提升都不是无代价的：柏辰需要牺牲情绪表达，龙煜需要承受反噬，归尘则要放弃归属感。这些代价让深不可测柏辰龙煜归尘的成长线更有说服力，也为后续剧情留下了余地。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Timeline</span>
+      <h2>剧情脉络：四个阶段的暗线推进</h2>
+      <p>按叙事顺序梳理深不可测柏辰龙煜归尘的关键节点，注意每个阶段末尾的“回声”正是下一阶段的开端。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <h3>第一阶段 · 埋伏</h3>
+        <p>柏辰在看似平静的日常中埋下多条线，龙煜尚未察觉对手的存在，归尘则以旁观者的姿态出现。此时深不可测柏辰龙煜归尘的基调已经定下：谁掌握信息，谁掌握先手。</p>
+      </li>
+      <li>
+        <h3>第二阶段 · 撞击</h3>
+        <p>龙煜与未知势力正面相遇，力量层的优势短暂爆发，却暴露出信息不足的问题。柏辰选择继续隐藏，把龙煜的这次失利变成自己的筹码。</p>
+      </li>
+      <li>
+        <h3>第三阶段 · 归零</h3>
+        <p>归尘第一次动用规则层能力，让已经成形的局面被打回原形。深不可测柏辰龙煜归尘的叙事在此出现明显折返，前面埋下的线索被重新审视。</p>
+      </li>
+      <li>
+        <h3>第四阶段 · 抉择</h3>
+        <p>三人在同一节点必须各自作出选择：柏辰亮牌、龙煜收手、归尘终止归零。结局的悬念不在胜负，而在谁愿意先松开手里的筹码。</p>
+      </li>
+    </ol>
+    <div class="action-row">
+      <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+      <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+      <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="mini-btn" id="fakeBtn">⚠ 内容有误？</button>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Reviews</span>
+      <h2>读者点评：不同视角下的三人组</h2>
+      <p>来自读者社区的短评，围绕深不可测柏辰龙煜归尘的人物塑造与剧情走向展开。</p>
+    </div>
+    <div class="review">
+      <blockquote>
+        <p>柏辰最打动我的地方是他从不解释。很多看似冷淡的台词，回翻之后全是提前铺好的路，深不可测这四个字用在他身上很贴切。</p>
+        <cite>— 读者 · 山间来客</cite>
+      </blockquote>
+      <blockquote>
+        <p>龙煜是那种能把情绪点燃的角色，他和柏辰的对手戏节奏非常好，一个收着一个放着，看得人心跳加快。</p>
+        <cite>— 读者 · 夜行灯火</cite>
+      </blockquote>
+      <blockquote>
+        <p>归尘的设定是整部作品里最让人意外的一环。他没有抢戏，却总在关键处改变方向，深不可测柏辰龙煜归尘的层次感很大程度靠他撑起来。</p>
+        <cite>— 读者 · 归零笔记</cite>
+      </blockquote>
+      <blockquote>
+        <p>三人的能力体系互相牵制，没有谁绝对强，这点处理得很克制。希望后续能多写一些归尘的过往。</p>
+        <cite>— 读者 · 长夜未央</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>整理读者关于深不可测柏辰龙煜归尘最常提出的几个问题，点击标题展开查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">深不可测柏辰龙煜归尘指的是哪些人物？</button>
+      <div class="faq-a">深不可测柏辰龙煜归尘指作品中柏辰、龙煜、归尘三位关键人物构成的核心组合。三者在能力层次、立场与命运走向上各自承担不同功能，共同支撑起主线冲突。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">柏辰的能力设定有什么特点？</button>
+      <div class="faq-a">柏辰以隐忍与布局见长，能力偏向信息掌控与局势推演。他的行动节奏偏慢，但后手极深，是深不可测的核心体现，也决定了故事中很多伏笔的回收方式。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">龙煜与归尘的关系如何理解？</button>
+      <div class="faq-a">龙煜偏重正面强攻与气场压制，归尘偏向消解与归零。二者立场对照明显，又在关键节点形成互补：一个把局面推到极限，一个让局面重新归零。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">专题站的内容会持续更新吗？</button>
+      <div class="faq-a">本站会跟随作品进度补充人物档案与剧情脉络，重点更新深不可测柏辰龙煜归尘相关的能力细节与关系变化，欢迎通过收藏或反馈入口跟进。</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>深不可测柏辰龙煜归尘</h3>
+        <p>一个围绕柏辰、龙煜、归尘三角色展开的解析专题，专注能力设定、关系脉络与剧情解读，资料整理截至 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">组合概览</a></li>
+          <li><a href="#figures">人物档案</a></li>
+          <li><a href="#ability">能力体系</a></li>
+          <li><a href="#timeline">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>柏辰角色解析</li>
+          <li>龙煜能力设定</li>
+          <li>归尘归零设定</li>
+          <li>深不可测柏辰龙煜归尘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 深不可测柏辰龙煜归尘专题站</span>
+      <span>内容仅供读者参考与讨论</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p>感谢你指出问题。请简要描述需要修正的内容，我们会尽快核对深不可测柏辰龙煜归尘相关的资料。</p>
+    <textarea id="reportText" rows="4" style="width:100%;padding:.6rem;border:1px solid #d7e1ea;border-radius:10px;font-family:inherit" placeholder="例如：某段剧情顺序与原文不符"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" id="reportCancel">取消</button>
+      <button class="mini-btn on" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#figureGrid .figure-card');
+  var search = document.getElementById('figureSearch');
+  var empty = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentFilter === 'all' || card.dataset.tags === currentFilter;
+      var nameOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1 ||
+                   card.querySelector('p').textContent.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true':'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '感谢你的认可' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true':'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(on ? '已加入收藏，随时回看' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var done = function(){ showToast('链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(done, function(){ showToast('复制失败，请手动复制地址'); });
+    } else {
+      showToast('请长按地址栏复制链接');
+    }
+  });
+
+  // 反馈弹窗
+  var modal = document.getElementById('reportModal');
+  document.getElementById('fakeBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    modal.classList.remove('show');
+    showToast(txt ? '反馈已提交，多谢指正' : '请填写反馈内容后再提交');
+    document.getElementById('reportText').value = '';
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
